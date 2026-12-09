@@ -39,6 +39,20 @@ Designed around speed, simplicity, and reliability in a workshop environment, **
 
 ---
 
+## Roadmap
+
+* [ ] Expand **Dashboard** analytics (monthly revenue summaries, service volume, and upcoming reminders overview)
+* [ ] Add customizable workshop branding (logo, company details, VAT/tax options) on exported PDF estimates
+* [ ] Introduce predefined parts/labor templates and inventory lookup for faster intake
+* [ ] Modernize UI/UX and optimize local database performance for multi-year workshop archives
+
+---
+
+## Author & Hardware Partnerships
+
+* **Developer:** Țuna Daniel (Independent Software Developer, Romania)
+* **Development Workflow:** Built using local database architectures and AI-assisted development tools to keep practical software lightweight, offline-capable, and accessible.
+
 ## Screenshots
 
 <img width="1040" height="990" alt="2025-06-23 12_05_09-" src="https://github.com/user-attachments/assets/897e65f4-c299-4cfb-a005-1a3062e3e131" />
@@ -54,20 +68,4 @@ Designed around speed, simplicity, and reliability in a workshop environment, **
 <img width="1033" height="982" alt="2025-06-23 12_08_53-Deviz Auto" src="https://github.com/user-attachments/assets/448fb9ce-544a-4827-ad64-38fe688f6855" />
 <img width="1034" height="990" alt="2025-06-23 12_07_17-Deviz Auto" src="https://github.com/user-attachments/assets/de9eb97e-7e32-4291-b369-65278ab799f1" />
 
-
-
 ---
-
-## Roadmap
-
-* [ ] Expand **Dashboard** analytics (monthly revenue summaries, service volume, and upcoming reminders overview)
-* [ ] Add customizable workshop branding (logo, company details, VAT/tax options) on exported PDF estimates
-* [ ] Introduce predefined parts/labor templates and inventory lookup for faster intake
-* [ ] Modernize UI/UX and optimize local database performance for multi-year workshop archives
-
----
-
-## Author & Hardware Partnerships
-
-* **Developer:** Țuna Daniel (Independent Software Developer, Romania)
-* **Development Workflow:** Built using local database architectures and AI-assisted development tools to keep practical software lightweight, offline-capable, and accessible.
